@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Crop Calendar</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <h1>Dashboard</h1>
+       <button onclick="window.location.href='logout.html'">Logout</button>    
+</header>
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <h2>Crop Calendar Dashboard</h2>
+        <p>Select a feature to continue</p>
+    </section>
+
+    <!-- Cards Section -->
+    <div class="cards">
+
+        <div class="card" onclick="goTo('info.html')">
+            <h3>Farming Insights</h3>
+        </div>
+
+        <div class="card" onclick="goTo('calendar.html')">
+            <h3>Crop Calendar</h3>
+        </div>
+
+        <div class="card" onclick="goTo('guide.html')">
+            <h3>Crop Guide</h3>
+        </div>
+
+        <div class="card" onclick="goTo('gardening.html')">
+            <h3>Home Gardening</h3>
+        </div>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
